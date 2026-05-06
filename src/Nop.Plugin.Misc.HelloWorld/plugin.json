@@ -1,0 +1,11 @@
+{
+  "Group": "Misc plugins",
+  "FriendlyName": "Hello World Plugin",
+  "SystemName": "Misc.HelloWorld",
+  "Version": "1.00",
+  "SupportedVersions": [ "4.90" ],
+  "Author": "Ahmad",
+  "DisplayOrder": 1,
+  "FileName": "Nop.Plugin.Misc.HelloWorld.dll",
+  "Description": "A simple Hello World plugin for learning purposes"
+}

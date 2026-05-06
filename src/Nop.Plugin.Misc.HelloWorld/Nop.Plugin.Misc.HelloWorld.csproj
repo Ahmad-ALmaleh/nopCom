@@ -1,0 +1,44 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Copyright>Your Name</Copyright>
+    <RootNamespace>Nop.Plugin.Misc.HelloWorld</RootNamespace>
+    <AssemblyName>Nop.Plugin.Misc.HelloWorld</AssemblyName>
+    <!-- تم تعديل مسار المخرجات للمسار المباشر لضمان الدقة -->
+    <NopPluginOutputDirectory>E:\KoaaProjectF\nopCommerce\src\Presentation\Nop.Web\Plugins\Misc.HelloWorld</NopPluginOutputDirectory>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- هذا هو المسار الذي أكدت أنت أنه المسار الصحيح على جهازك -->
+    <ProjectReference Include="E:\KoaaProjectF\nopCommerce\src\Presentation\Nop.Web\Nop.Web.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="plugin.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="Views\**\*">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+
+  <Target Name="NopTarget" AfterTargets="Build">
+    <!-- نسخ ملف الـ DLL -->
+    <Copy SourceFiles="$(OutputPath)$(AssemblyName).dll" DestinationFolder="$(NopPluginOutputDirectory)" />
+    <!-- نسخ ملف plugin.json -->
+    <Copy SourceFiles="plugin.json" DestinationFolder="$(NopPluginOutputDirectory)" />
+    <!-- نسخ المجلدات الفرعية مثل Views -->
+    <ItemGroup>
+      <ViewsFiles Include="Views\**\*.*" />
+    </ItemGroup>
+    <Copy SourceFiles="@(ViewsFiles)" DestinationFolder="$(NopPluginOutputDirectory)\Views\%(RecursiveDir)" />
+  </Target>
+  
+</Project>

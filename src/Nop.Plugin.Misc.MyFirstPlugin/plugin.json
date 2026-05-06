@@ -1,0 +1,11 @@
+﻿{
+  "Group": "Misc",
+  "FriendlyName": "My First Plugin",
+  "SystemName": "Misc.MyFirstPlugin",
+  "Version": "1.00",
+  "SupportedVersions": [ "4.70" ], // استبدله برقم إصدار المنصة لديك
+  "Author": "Ahmad",
+  "DisplayOrder": 1,
+  "FileName": "Nop.Plugin.Misc.MyFirstPlugin.dll",
+  "Description": "هذا أول بلغن أقوم ببرمجته لتعلم المنصة"
+}

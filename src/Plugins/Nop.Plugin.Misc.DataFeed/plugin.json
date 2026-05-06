@@ -1,0 +1,11 @@
+{
+  "Group": "Misc",
+  "FriendlyName": "Data Feed",
+  "SystemName": "Misc.DataFeed",
+  "Version": "1.00",
+  "SupportedVersions": [ "4.90" ],
+  "Author": "Koaa Creative",
+  "DisplayOrder": 1,
+  "FileName": "Nop.Plugin.Misc.DataFeed.dll",
+  "Description": "Data Feed Manager - Export products to Google, Facebook, Amazon and more"
+}

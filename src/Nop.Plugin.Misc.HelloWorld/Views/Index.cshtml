@@ -1,0 +1,27 @@
+﻿@model Nop.Plugin.Misc.HelloWorld.Models.HelloWorldModel
+
+@{
+	Layout = "_AdminLayout";
+	ViewBag.Title = "Hello World Plugin";
+}
+
+<div class="content-header clearfix">
+	<h1 class="float-left">
+		Hello World Plugin
+	</h1>
+</div>
+
+<section class="content">
+	<div class="container-fluid">
+		<div class="card card-default">
+			<div class="card-body">
+				<div class="alert alert-success" role="alert">
+					<h4 class="alert-heading">✅ تم التحميل بنجاح!</h4>
+					<p>@Model.Message</p>
+					<hr>
+					<p class="mb-0">هذا أول Plugin تُنشئه في nopCommerce 4.90</p>
+				</div>
+			</div>
+		</div>
+	</div>
+</section>

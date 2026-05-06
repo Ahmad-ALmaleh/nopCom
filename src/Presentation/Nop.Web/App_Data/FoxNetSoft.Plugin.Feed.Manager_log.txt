@@ -1,0 +1,4 @@
+2026.05.04 09:10:47:4816*******
+Error. Error. Feed Manager Task (RunAsync). error=An error occurred while sending the request.
+2026.05.04 10:30:00:4446*******
+Error. Error. Feed Manager Task (RunAsync). error=An error occurred while sending the request.
